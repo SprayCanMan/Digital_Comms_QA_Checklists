@@ -1,0 +1,299 @@
+## B2C CAMPAIGNS
+
+### EMAIL CAMPAIGNS
+
+#### **Deliverability & Infrastructure Testing**
+- [ ] SPF record validation (sender authentication)
+- [ ] DKIM signature verification (email authentication)
+- [ ] DMARC policy compliance check
+- [ ] IP address reputation check (sender score)
+- [ ] Domain reputation verification
+- [ ] Reverse DNS (PTR record) validation
+- [ ] Bounce rate monitoring setup
+- [ ] Complaint rate threshold verification
+- [ ] List hygiene validation (remove hard bounces, invalid addresses)
+- [ ] Suppression list application (unsubscribes, complaints, bounces)
+- [ ] Spam trap detection protocols
+- [ ] Blocklist checking (Spamhaus, SURBL, etc.)
+- [ ] Email authentication aggregate reports (DMARC) review
+- [ ] ISP feedback loop registration verification
+- [ ] Engagement-based sending validation
+- [ ] Throttling rules for ISP limits
+- [ ] Dedicated vs shared IP appropriateness
+- [ ] Warm-up schedule adherence (new IPs/domains)
+
+#### **Spam & Content Analysis Testing**
+- [ ] Spam assassin score check (target: <5)
+- [ ] Mail Tester or similar tool scan (target: 10/10)
+- [ ] Spam keyword density analysis (spam trigger words)
+- [ ] Subject line spam score testing
+- [ ] Excessive punctuation check (!!!, ???, $$$)
+- [ ] ALL CAPS usage validation (subject & body)
+- [ ] Red flag phrases identification ("Act now!", "Free money", "Click here")
+- [ ] URL shortener usage check (avoid bit.ly, tinyurl in high-volume campaigns)
+- [ ] Hidden text detection (white text on white background)
+- [ ] Image-to-text ratio validation (recommended 60:40 or 80:20)
+- [ ] Email file size check (keep under 102KB for Gmail clipping)
+- [ ] Embedded forms/JavaScript removal
+- [ ] Suspicious attachment scanning
+- [ ] Excessive link quantity check
+- [ ] Misleading subject line audit
+- [ ] Sender name legitimacy verification
+- [ ] Reply-to address validity
+
+#### **Content Quality & Accuracy Testing**
+- [ ] Spelling and grammar check (automated + manual)
+- [ ] Branded terminology consistency
+- [ ] Product name accuracy verification
+- [ ] Pricing accuracy validation
+- [ ] Promotional terms and conditions accuracy
+- [ ] Legal disclaimer presence and accuracy
+- [ ] Copyright year verification
+- [ ] Trademarked terms proper usage (®, ™)
+- [ ] Currency symbol and format accuracy
+- [ ] Date and time formatting consistency
+- [ ] Address and contact information accuracy
+- [ ] Social media handle verification
+- [ ] Tone and voice brand alignment
+- [ ] Reading level appropriateness (Flesch-Kincaid)
+- [ ] Call-to-action clarity and prominence
+- [ ] Value proposition clarity
+- [ ] Mobile-friendly content length
+
+#### **Link & URL Validation Testing**
+- [ ] All hyperlinks functional (click testing)
+- [ ] URL redirect chain validation (minimize redirects)
+- [ ] Landing page URL accuracy
+- [ ] Deep link functionality (mobile apps)
+- [ ] UTM parameter implementation verification
+- [ ] UTM parameter naming convention consistency
+- [ ] UTM parameter encoding check (special characters)
+- [ ] Link tracking functionality (click tracking enabled)
+- [ ] Unsubscribe link presence and functionality
+- [ ] Preference center link functionality
+- [ ] View-in-browser link functionality
+- [ ] Footer legal links validation
+- [ ] Social media links accuracy
+- [ ] SSL certificate validation on landing pages (HTTPS)
+- [ ] Link text vs destination alignment (no misleading anchors)
+- [ ] Protocol consistency (HTTP vs HTTPS)
+- [ ] Relative vs absolute URL appropriateness
+- [ ] Link cloaking/masking appropriateness
+- [ ] QR code functionality (if applicable)
+- [ ] Cross-domain tracking setup validation
+
+#### **Personalization & Dynamic Content Testing**
+- [ ] Merge tag/variable syntax validation
+- [ ] Fallback content for missing data fields
+- [ ] First name personalization accuracy
+- [ ] Last name personalization accuracy
+- [ ] Company name personalization (if B2C with account data)
+- [ ] Location-based content accuracy
+- [ ] Birthday/anniversary personalization
+- [ ] Product recommendation accuracy
+- [ ] Purchase history dynamic content
+- [ ] Abandoned cart item accuracy
+- [ ] Browse abandonment product accuracy
+- [ ] Loyalty tier dynamic content
+- [ ] Point balance accuracy
+- [ ] Conditional content logic validation
+- [ ] Dynamic subject line personalization
+- [ ] Dynamic preheader text
+- [ ] Gender-based personalization appropriateness
+- [ ] Age-based content appropriateness
+- [ ] Custom data field population
+- [ ] API integration data accuracy
+- [ ] Real-time content generation validation
+- [ ] Countdown timer functionality and accuracy
+
+#### **Segmentation & Targeting Validation**
+- [ ] Audience segment definition accuracy
+- [ ] Inclusion criteria validation
+- [ ] Exclusion criteria validation
+- [ ] Segment size expectation vs actual
+- [ ] Overlap analysis between segments
+- [ ] Suppression segment application
+- [ ] Control group holdout percentage
+- [ ] Seed list inclusion
+- [ ] Test list validation
+- [ ] VIP/priority segment identification
+- [ ] Demographic filter accuracy
+- [ ] Behavioral filter accuracy
+- [ ] Engagement-based segmentation
+- [ ] Purchase frequency segmentation
+- [ ] Lifecycle stage segmentation
+- [ ] Geolocation targeting accuracy
+- [ ] Time zone-based segmentation
+- [ ] Device type segmentation
+- [ ] Email client segmentation
+- [ ] Language preference segmentation
+- [ ] Opt-in status verification
+- [ ] Data freshness validation (recency)
+
+#### **A/B & Multivariate Testing Validation**
+- [ ] Test hypothesis documentation
+- [ ] Test variable isolation (single variable for A/B)
+- [ ] Sample size sufficiency calculation
+- [ ] Split percentage accuracy (50/50, 70/30, etc.)
+- [ ] Random assignment validation
+- [ ] Control group definition
+- [ ] Winner selection criteria definition
+- [ ] Statistical significance threshold setting
+- [ ] Minimum runtime determination
+- [ ] Subject line variant testing
+- [ ] From name variant testing
+- [ ] Send time variant testing
+- [ ] Content variant testing
+- [ ] CTA variant testing
+- [ ] Image variant testing
+- [ ] Layout variant testing
+- [ ] Offer variant testing
+- [ ] Multivariate test cell distribution validation
+- [ ] Test tracking and measurement setup
+- [ ] Winner rollout automation configuration
+
+#### **Cross-Client & Device Rendering Testing**
+- [ ] Gmail web rendering (Chrome, Firefox, Safari)
+- [ ] Gmail mobile app rendering (iOS, Android)
+- [ ] Outlook 2016/2019/365 Windows rendering
+- [ ] Outlook Mac rendering
+- [ ] Outlook.com web rendering
+- [ ] Apple Mail desktop rendering
+- [ ] Apple Mail iOS rendering
+- [ ] Yahoo Mail web rendering
+- [ ] Yahoo Mail mobile app rendering
+- [ ] AOL Mail rendering
+- [ ] Samsung Email rendering
+- [ ] Native Android email client rendering
+- [ ] Thunderbird rendering
+- [ ] ProtonMail rendering
+- [ ] High-resolution display (Retina) rendering
+- [ ] Low-resolution display rendering
+- [ ] Mobile portrait orientation rendering
+- [ ] Mobile landscape orientation rendering
+- [ ] Tablet rendering (iPad, Android tablets)
+- [ ] Smartwatch preview rendering (Apple Watch, Wear OS)
+- [ ] Dark mode rendering (all major clients)
+- [ ] Light mode rendering
+- [ ] Auto dark mode toggle testing
+- [ ] Custom font rendering (web fonts vs fallbacks)
+- [ ] Emoji rendering consistency
+- [ ] Image blocking scenario (images off)
+- [ ] Alt text visibility when images blocked
+- [ ] Animated GIF rendering and fallback
+- [ ] Background image support testing
+- [ ] CSS support across clients
+- [ ] Responsive design breakpoint testing
+- [ ] Fluid vs hybrid layout testing
+- [ ] Column stacking behavior on mobile
+- [ ] Font size legibility on small screens
+- [ ] Button tap target size (minimum 44x44px)
+- [ ] Truncation handling (subject line, preheader)
+
+#### **Accessibility (ADA/WCAG Compliance) Testing**
+- [ ] Semantic HTML structure validation
+- [ ] Proper heading hierarchy (H1, H2, H3)
+- [ ] Alt text for all images (descriptive, not "image")
+- [ ] Decorative image alt attribute (alt="")
+- [ ] Link text descriptiveness (avoid "click here")
+- [ ] Color contrast ratio compliance (WCAG AA: 4.5:1 minimum)
+- [ ] Text color vs background contrast
+- [ ] Button/CTA color contrast
+- [ ] Text resizing capability (up to 200%)
+- [ ] Screen reader compatibility testing (JAWS, NVDA, VoiceOver)
+- [ ] Keyboard navigation capability
+- [ ] Focus indicators on interactive elements
+- [ ] Table structure for layout (avoid if possible)
+- [ ] Role attributes for custom elements
+- [ ] ARIA labels where appropriate
+- [ ] Language attribute declaration (lang="en")
+- [ ] Reading order logical flow
+- [ ] Form label associations
+- [ ] Error message accessibility
+- [ ] Skip navigation links (for complex emails)
+- [ ] Video/audio alternative text or transcripts
+- [ ] Blinking/flashing content avoidance (<3 Hz)
+- [ ] Motion/animation pause option
+- [ ] Dark mode accessibility considerations
+- [ ] Cognitive accessibility (simple language, clear structure)
+
+#### **Brand & Design Compliance Testing**
+- [ ] Logo usage correctness (version, placement)
+- [ ] Logo clear space adherence
+- [ ] Color palette compliance (hex codes)
+- [ ] Typography guidelines adherence
+- [ ] Brand voice and tone alignment
+- [ ] Image quality standards (resolution, compression)
+- [ ] Photography style consistency
+- [ ] Icon style consistency
+- [ ] Illustration style consistency
+- [ ] Layout grid system adherence
+- [ ] White space usage appropriateness
+- [ ] Visual hierarchy effectiveness
+- [ ] Template consistency with brand standards
+- [ ] Legal/compliance copy inclusion
+
+#### **Legal & Compliance Testing**
+- [ ] CAN-SPAM compliance (US)
+- [ ] GDPR compliance (EU)
+- [ ] CASL compliance (Canada)
+- [ ] CCPA compliance (California)
+- [ ] Physical mailing address presence
+- [ ] Unsubscribe link presence and prominence
+- [ ] One-click unsubscribe functionality
+- [ ] Unsubscribe processing timeframe (<10 business days)
+- [ ] Clear sender identification
+- [ ] Accurate subject line (no deceptive practices)
+- [ ] Privacy policy link
+- [ ] Terms and conditions link (if required)
+- [ ] Age gate compliance (alcohol, tobacco, cannabis)
+- [ ] Medical disclaimer (health-related content)
+- [ ] Financial disclaimer (investment content)
+- [ ] Sweepstakes/contest rules link
+- [ ] Promotional terms and conditions
+- [ ] Do Not Sell My Info link (CCPA)
+- [ ] Cookie policy notification
+- [ ] Affiliate disclosure (if applicable)
+- [ ] Industry-specific regulations (HIPAA, COPPA, etc.)
+
+#### **End-to-End & Integration Testing**
+- [ ] Seed list test send (internal team)
+- [ ] Inbox placement verification (inbox vs spam)
+- [ ] Rendering across seed test accounts
+- [ ] Internal stakeholder approval
+- [ ] Legal/compliance team approval
+- [ ] ESP platform integration validation
+- [ ] CRM data sync accuracy
+- [ ] E-commerce platform integration (order data)
+- [ ] Analytics platform tracking pixel/code
+- [ ] Marketing automation trigger validation
+- [ ] Webhook/API callback functionality
+- [ ] Real-time personalization engine connection
+- [ ] Content recommendation engine integration
+- [ ] Customer data platform (CDP) integration
+- [ ] Tag management system integration
+- [ ] Event tracking validation (opens, clicks, conversions)
+- [ ] Conversion tracking setup
+- [ ] Revenue attribution validation
+- [ ] Custom event parameter passing
+- [ ] Unsubscribe sync to CRM
+- [ ] Preference center updates sync
+- [ ] Bounce processing automation
+- [ ] Complaint handling automation
+- [ ] Re-engagement workflow trigger testing
+- [ ] Cross-channel orchestration validation
+
+#### **Send Schedule & Timing Validation**
+- [ ] Send date accuracy
+- [ ] Send time optimization based on data
+- [ ] Time zone-based sending configuration
+- [ ] Send volume throttling (if needed)
+- [ ] Business hours sending appropriateness
+- [ ] Holiday/weekend send appropriateness
+- [ ] Blackout date avoidance (brand/industry)
+- [ ] Frequency cap compliance
+- [ ] Cadence alignment with customer preference
+- [ ] Timezone conversion accuracy
+- [ ] Daylight saving time handling
+- [ ] Scheduling system confirmation
+- [ ] Send cancellation procedure understanding
